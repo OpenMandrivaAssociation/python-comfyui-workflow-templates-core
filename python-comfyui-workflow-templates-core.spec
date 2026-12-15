@@ -1,5 +1,5 @@
 Name:		python-comfyui-workflow-templates-core
-Version:	0.3.422
+Version:	0.3.426
 Release:	1
 Summary:	Loader for ComfyUI workflow templates
 License:	MIT
